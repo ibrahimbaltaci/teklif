@@ -1,4 +1,4 @@
-const CACHE = 'teklif-517e77900e';
+const CACHE = 'teklif-5d1c99b574';
 const ASSETS = ['./', './index.html', './manifest.webmanifest',
   './icon-192.png', './icon-512.png', './icon-maskable.png', './apple-touch-icon.png'];
 
