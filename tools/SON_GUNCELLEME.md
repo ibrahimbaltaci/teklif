@@ -1,73 +1,97 @@
 # Son veri güncellemesi
 
-**2026-12-07 15:54** (TSİ) — sitede stokta **765** ürün (önceki 782). Eklenen **5**, çıkan **22**, fiyatı değişen **24**.
+**2026-12-14 21:48** (TSİ) — sitede stokta **735** ürün (önceki 765). Eklenen **11**, çıkan **41**, fiyatı değişen **22**.
 
 ## Eklenen ürünler
 
-- Franke Davlumbaz Isola Gloss Plus Ev8+ Bk A37 — 49.760,00 ₺
-- Franke FRSL 604 C T BK 60 cm Elektrikli Cam Seramik Ocak — 24.000,00 ₺
-- Homend Jetsteam Pro 9000 9 Bar Basınçlı Otomatik Kireç Temizlemeli Buhar Kazanlı Ütü Gold Siyah — 11.400,00 ₺
-- Hoover HRE-H11A2TBE-17 11 kg Wi-Fi + Bluetooth Bağlantılı Isı Pompalı Beyaz Kurutma Makinesi — 23.500,00 ₺
-- Real Stone Sümela Gri Spiralli Mutfak Eviye Bataryası — 9.500,00 ₺
+- Teka Country Krem Ankastre Set (Dos 60.2 VN-GSC 64320 RBC VN-Hak 627 R VN) — 79.500,00 ₺
+- Teka Country Krem Ankastre Set (Hak 627 R VN-GSC 75330 RBC VN-DOS 60.2 VN) — 79.500,00 ₺
+- Teka Country Krem Ankastre Set (Hak 627 R VN-GSC 75330 RBC VN-DOS 90.2 VN) — 84.400,00 ₺
+- Teka D 209C W TR 9 kg Isı Pompalı Çamaşır Kurutma Makinesi — 34.500,00 ₺
+- Teka D 209C W TR 9 kg Isı Pompalı Çamaşır Kurutma – WM 21041 W TR 10 kg 1400 Devir Çamaşır Makinesi İkili Set — 59.000,00 ₺
+- Teka Dos 60.2 VN Vanilya Country Davlumbaz — 23.850,00 ₺
+- Teka GSC 75330 RBC VN 75cm Country 5 Gözlü Krem Ankastre Ocak — 24.000,00 ₺
+- Teka HLC 8400 Multifonksiyonel Kompakt Ankastre Siyah Fırın (45 cm) — 39.900,00 ₺
+- Teka RSL 73360 FI EU Ankastre Buzdolabı — 49.900,00 ₺
+- Teka RSL 73360 FI EU Ankastre Buzdolabı – RSF 73360 FI 8 Çekmeceli Dikey No Frost Ankastre Derin Dondurucu — 94.000,00 ₺
+- Teka WM 21041 W TR 10 kg 1400 Devir Çamaşır Makinesi — 37.990,00 ₺
 
 ## Stoktan çıkan ürünler
 
-- Franke Box FBI 705 Bk Aspiratör
-- Franke Fmw 250 Cr2 Mikrodalga
-- Franke Krom – Siyah Lina Duşlama Özellikli Spiralli Eviye Bataryası
-- Franke Maris MRG 110-52 Granit Eviye-Active Plus 2.0 Armatür-Sıvı Sabunluk Üçlü Set Stone Grey
-- Franke Maris Mrg 210/110-52 Stone Grey Granit Evye
-- Franke Vertical FPJ 915 V BK A 90 Cm Siyah Davlumbaz
-- GL General GLD 039RS Rustıc 90 cm Siyah Rustik Davlumbaz
-- GL General GLF 9050RSP Desire 90 cm Kuzine Rustik Siyah Fırın Piliç Çevirme
-- GL General Rustik Siyah Set 90 cm(Desire 90 Kuzine Fırın- GLD 039RS Davlumbaz)
-- Real Stone P018 Bergama Granit Evye Antrasit 70×46 Cm Tezgah Üstü-Altı
-- Teka AUK 978 Pullout Krom Spiralli Mutfak Bataryası Teşhir
-- Teka Country Krem Ankastre Set (Dos 60.2 VN-GSC 64320 RBC VN-Hak 627 R VN)
-- Teka Country Krem Ankastre Set (Hak 627 R VN-GSC 75330 RBC VN-DOS 90.2 VN)
-- Teka D 209C W TR 9 kg Isı Pompalı Çamaşır Kurutma Makinesi
-- Teka D 209C W TR 9 kg Isı Pompalı Çamaşır Kurutma – WM 21041 W TR 10 kg 1400 Devir Çamaşır Makinesi İkili Set
-- Teka DFI 46950 Tam Ankastre 9 Programlı Ankastre Bulaşık Makinesi
-- Teka Dos 60.2 VN Vanilya Country Davlumbaz
-- Teka GO 939 Döner ve Esnek Başlıklı, Çift Kumandalı Profesyonel Krom Mutfak Eviye Bataryası
-- Teka GSC 75330 RBC VN 75cm Country 5 Gözlü Krem Ankastre Ocak
-- Teka RBF 78725 GWH EU No Frost Beyaz Solo Buzdolabı
-- Teka Square 40.40 TG Avena Bej Granit Mutfak Eviyesi
-- Teka WM 21041 W TR 10 kg 1400 Devir Çamaşır Makinesi
+- Crauf Stella 4470 PVD Inox Paslanmaz Çelik Mutfak Eviyesi
+- Crauf Venüs 3054 Inox 50×40 Tezgah Altı Paslanmaz Çelik Mutfak Eviyesi
+- Franke Beyaz Ankastre Set( FPJ 915 V WH A -FSL 86 H WH-FHNS 905 4G TC WH C)
+- Franke Comfort Sıvı Sabunluk Siyah
+- Franke Fhns 905 4G TC WH C Wok Gözlü Beyaz Cam Ankastre Ocak
+- Franke Maris MRG 110-52 Granit Eviye-Active Plus 2.0 Armatür-Sıvı Sabunluk Üçlü Set Nero
+- Franke Maris MRG 110-72 Granit Eviye-Active Plus Doccia 2.0 Armatür-Sıvı Sabunluk Üçlü Set Nero
+- GL General 40×45 Antrasit Petek Dokulu Çelik Mutfak Eviyesi 304 Paslanmaz Çelik 1mm
+- GL General 50X40 Inox Petek Dokulu Çelik Mutfak Eviyesi 304 Paslanmaz Çelik 1mm
+- Homend Dustrider Pro 1270H Toz İstasyonlu Ergonomik Dikey Süpürge Siyah
+- Homend Jetsteam Pro 9000 9 Bar Basınçlı Otomatik Kireç Temizlemeli Buhar Kazanlı Ütü Gold Siyah
+- Hoover NDEH11A2TSBEX-17 11 kg Wi-Fi Bağlantılı Isı Pompalı Kurutma Makinesi
+- Livinox Zero_4070R10 40x70cm Tek Gözlü Damlalıksız Polisajlı Paslanmaz Çelik Mutfak Eviyesi
+- Real Stone Ares Rustik Arıtmalı Bakır Mutfak Eviye Bataryası
+- Real Stone BT001 Abant Arıtmalı Kuğu Eviye Bataryası Antrasit
+- Real Stone K012 Antrasit Mutfak Evyesi + Abant Antrasit Arıtmalı Mutfak Bataryası
+- Real Stone K012 Gri Mutfak Evyesi + Abant Arıtmalı Mutfak Bataryası
+- Real Stone Martis Arıtmalı Spiralli Siyah Eviye Bataryası
+- Real Stone P004 Antrasit Eviye-Abant Antrasit Batarya
+- Real Stone P005 Troya 100 Antrasit Eviye – Real Stone Abant Antrasit Batarya
+- Real Stone P015 Laodikya 100 XL Krem Granit Mutfak Evyesi 100×50 Cm
+- Real Stone P018 Bergama Granit Evye Gri 70×46 Cm Tezgah Üstü-Altı
+- Real Stone P019 Nemrut Granit Mutfak Eviyesi Cappucino Tezgah Altı – Üstü 97×52 Cm İki Gözlü
+- Teka Akastre Set Teşhir ( HAK 625 BK – ATV 60 BK – HL LUX 60 4G AI AL Ocak)
+- Teka Ankastre Set ( HAK 625 BK BörekŞefim – GBC 64002 BK – ATV 60 BK )
+- Teka Ankastre Set (TL 6210 Aspiratör+TBC 32010 BK 2 Gözlü Elektrikli Ocak)
+- Teka Ankastre Set Siyah ( Hak 625 BK Börek Şefim – ATV 60 BK – GBC 75030 BK )
+- Teka Ankastre Set Siyah ( HAK 625 BK Börek Şefim- ATV 60 BK- ML 8200 – GBE 64002 BK )
+- Teka Ankastre Set Siyah ( HLB 8400 BK HydroClean PRO – ATV 60 BK – HF LUX 70 5G )
+- Teka ATV 60 Siyah Davlumbaz
+- Teka Be Linea RS15 50.40 Pureclean Paslanmaz Çelik Eviye
+- Teka Chef 4 Gri Ankastre Set ( HAK 625 ST BörekŞefim – GBC 64002 KBC ST (E4)-ATV 60 PRO ST)
+- Teka CHEF 5 Ankastre Set Siyah ( HAK 625 BK Börek Şefim – ATV 60 BK – GBE 64002 KBC BK )
+- Teka GBC 64002 KBC ST Döküm ızgara Gri Ankastre Ocak
+- Teka GBE 64002 KBC Beyaz Ankastre Ocak
+- Teka RBF 78615 RTR Retro No Frost Buzdolabı
+- Teka Rustik Ankastre Set Vanilya (HRB 6300 VN- DOS 60.1 VN- EH 60 – MWR 32 BİA VN) Teşhir
+- Teka Siyah Ankastre Set ( HAK 625 BK BörekŞefim – ATV 60 Siyah – Teka Hf Lux 70 5g Aı Al Tr Cı Ankastre Ocak )
+- Teka Tbc 32010 Ttc Bk 2 Gözlü Elektrikli Ocak
+- Teka TL 6310 Inox Sürgülü Aspiratör Teşhir
+- Teka-AFF 87601 MST Entegre Davlumbazlı 80 cm DirectSense İndüksiyon Ocak
 
 ## Fiyatı değişen ürünler
 
 | Ürün | Eski | Yeni |
 |---|---:|---:|
-| Fleko SSC1-S2 Inox Yüksek Lavabo Bataryası | 2.750,00 ₺ | 2.500,00 ₺ |
-| GL General Redux 58×44 Antrasit Petek Dokulu Sol 1,5 Gözlü Paslanmaz Çelik Mutfak Eviyesi | 9.800,00 ₺ | 8.750,00 ₺ |
-| GL General Redux 58×44 Gold Sağ 1,5 Gözlü Paslanmaz Çelik Mutfak Eviyesi | 9.800,00 ₺ | 8.750,00 ₺ |
-| GL General Redux 58×44 Inox Petek Dokulu Sağ 1,5 Gözlü Paslanmaz Çelik Mutfak Eviyesi | 9.800,00 ₺ | 8.750,00 ₺ |
-| GL General Redux 58×44 Inox Petek Dokulu Sol 1,5 Gözlü Paslanmaz Çelik Mutfak Eviyesi | 9.800,00 ₺ | 8.750,00 ₺ |
-| Real Stone BT003 Göksu L Kuğu Eviye Bataryası Beyaz | 7.300,00 ₺ | 5.250,00 ₺ |
-| Real Stone K012 Beyaz Mutfak Evyesi + Abant Beyaz Arıtmalı Mutfak bataryası | 20.000,00 ₺ | 17.280,00 ₺ |
-| Real Stone P005 Granit Eviye-Göksu L Kuğu Eviye Bataryası Beyaz | 16.700,00 ₺ | 13.500,00 ₺ |
-| Teka Country Antrasit Ankastre Set (HAK 627 R AT-Dos 60.2 AT-GSC 64320 RBC AT) | 80.000,00 ₺ | 77.500,00 ₺ |
-| Teka Country Set Rustik Antrasit Ankastre Set(HAK 627 R AT-DOS 90.2 AT-GSC 75330 RBC AT) | 82.500,00 ₺ | 74.500,00 ₺ |
-| Teka FlexLinea RS15 50.40 Titanium Pvd Kaplama Paslanmaz Çelik Eviye | 25.500,00 ₺ | 31.500,00 ₺ |
-| Teka GSC 75330 RBC AT 75cm Country 5 Gözlü Ankastre Ocak | 22.900,00 ₺ | 22.000,00 ₺ |
-| Teka HF LUX 70 5G AI AL TR CI Ankastre Ocak | 10.298,00 ₺ | 10.198,00 ₺ |
-| Teka IR 8430 5 Zone 80 cm Siyah İndüksiyon Ocak | 51.990,00 ₺ | 62.300,00 ₺ |
-| Teka IZC 64010 BK MSS 60 cm İndüksiyon Ocak | 22.750,00 ₺ | 14.200,00 ₺ |
-| Teka Paslanmaz Tel Sepet Bulaşıklık Eviye Aksesuarı | 2.639,00 ₺ | 900,00 ₺ |
-| Teka RBF 78615 RTR Retro No Frost Buzdolabı | 62.000,00 ₺ | 61.100,00 ₺ |
-| Teka RSF 73360 FI 8 Çekmeceli Dikey No Frost Ankastre Derin Dondurucu | 44.198,00 ₺ | 44.098,00 ₺ |
-| Teka Square 760 TG Çift Hazneli Tezgahaltı Bej Tegranite Eviye | 17.192,00 ₺ | 12.500,00 ₺ |
-| Teka Stage Be 625 Paslanmaz Çelik Sol Mutfak Evyesi | 4.990,00 ₺ | 4.500,00 ₺ |
-| Teka Tb 770 Vitroseramik Elektirikli Ankastre Ocak | 12.100,00 ₺ | 11.500,00 ₺ |
-| Teka Tbc 32010 Ttc Bk 2 Gözlü Elektrikli Ocak | 9.650,00 ₺ | 9.900,00 ₺ |
-| Teka TBC 64010 TTC 60 cm Vitroseramik Elektrikli Ocak | 10.400,00 ₺ | 9.250,00 ₺ |
-| Teka TR 951 Cam Seramik Elektirikli Ocak | 20.450,00 ₺ | 20.200,00 ₺ |
+| Franke Marıs Fma 86 Bk Black Ankastre Fırın | 43.900,00 ₺ | 52.760,00 ₺ |
+| GL General 60 cm Rustik Krem Set (GLD 022RK – GLF 6040RK- GLF 6007RK ) | 54.500,00 ₺ | 45.000,00 ₺ |
+| GL General GLF 9050X Desire 90 cm Kuzine Inox Fırın Piliç Çevirme | 58.800,00 ₺ | 49.500,00 ₺ |
+| GL General Rustik Inox Set (GLF 9050X Desire Kuzine-GLD 041X Lıne Davlumbaz) | 73.000,00 ₺ | 57.500,00 ₺ |
+| GL General Rustik Krem Set 90 cm( GLF 9050RKP Desire 90 Kuzine Fırın-GLD 040RK Davlumbaz) | 73.000,00 ₺ | 57.500,00 ₺ |
+| GL General Siyah Rustik Set (GLO 052ELS- GLD 021RS- GLF 6008RS) | 62.700,00 ₺ | 45.000,00 ₺ |
+| Teka Country Antrasit Ankastre Set (HAK 627 R AT-Dos 60.2 AT-GSC 64320 RBC AT) | 77.500,00 ₺ | 79.500,00 ₺ |
+| Teka Country Set Rustik Antrasit Ankastre Set(HAK 627 R AT-DOS 90.2 AT-GSC 75330 RBC AT) | 74.500,00 ₺ | 84.400,00 ₺ |
+| Teka Dos 60.2 At Antrasit Country Davlumbaz | 19.950,00 ₺ | 23.850,00 ₺ |
+| Teka DOS 90.2 AT Antrasit Country Serisi Duvar Tipi Davlumbaz | 18.900,00 ₺ | 25.800,00 ₺ |
+| Teka DOS 90.2 VN Krem Country Serisi Duvar Tipi Davlumbaz | 18.900,00 ₺ | 25.800,00 ₺ |
+| Teka EX 60.1 4G AI AL DR CI NTB 60 Cm Gazlı Ankastre Ocak | 17.300,00 ₺ | 16.950,00 ₺ |
+| Teka GSC 64320 RBC AT OB COUNTRY Antrasit Ankastre Ocak | 20.400,00 ₺ | 24.400,00 ₺ |
+| Teka GSC 64320 RBC VN OB Country Krem Ankastre Ocak | 19.200,00 ₺ | 24.400,00 ₺ |
+| Teka GSC 75330 RBC AT 75cm Country 5 Gözlü Ankastre Ocak | 22.000,00 ₺ | 24.000,00 ₺ |
+| Teka GZC 95320 XBC BK (E4) Siyah Cam Ankastre Ocak | 32.800,00 ₺ | 32.500,00 ₺ |
+| Teka HAK 627 R AT Country Fırın | 19.300,00 ₺ | 26.300,00 ₺ |
+| Teka Hak 627 R VN Country Krem Ankastre Fırın | 22.700,00 ₺ | 26.300,00 ₺ |
+| Teka HF LUX 70 5G AI AL TR CI Ankastre Ocak | 10.198,00 ₺ | 10.099,00 ₺ |
+| Teka IZC 64010 BK MSS 60 cm İndüksiyon Ocak | 14.200,00 ₺ | 16.650,00 ₺ |
+| Teka Tb 770 Vitroseramik Elektirikli Ankastre Ocak | 11.500,00 ₺ | 11.200,00 ₺ |
+| Teka TR 951 Cam Seramik Elektirikli Ocak | 20.200,00 ₺ | 19.790,00 ₺ |
 
 ## Geçmiş
 
 | Tarih | Toplam | Eklenen | Çıkan | Fiyat değişen |
 |---|---:|---:|---:|---:|
+| 2026-12-14 21:48 | 735 | 11 | 41 | 22 |
 | 2026-12-07 15:54 | 765 | 5 | 22 | 24 |
 | 2026-11-30 16:11 | 782 | 76 | 34 | 43 |
 | 2026-11-16 13:49 | 740 | 24 | 34 | 20 |
